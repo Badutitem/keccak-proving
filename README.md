@@ -54,7 +54,7 @@ This track aims to certify in Lean 4 that a stated representation or arithmetiza
 | Lean toolchain | `leanprover/lean4:v4.36.0` (`611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`) |
 | Mathlib | `leanprover-community/mathlib4` @ `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` |
 | Allowed axioms | `propext`, `Classical.choice`, `Quot.sound` (no `sorry`, no `native_decide`, no `bv_decide` axioms) |
-| Kernel suite | `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron` |
+| Checker suite (five independent implementations plus `leanchecker-paranoid`) | `leanchecker`, `leanchecker-paranoid`, `lean4lean`, `nanoda`, `con-leche`, `con-ron` |
 | Permutation spec | NIST FIPS PUB 202 (August 2015), §§3.1–3.4 (`Keccak-f[1600] = Keccak-p[1600, 24]`); XKCP `KeccakF-1600-IntermediateValues.txt` |
 | Upstream prover | `leanEthereum/leanVM` @ `d3228718029c792de015f75f469624ba2ac8f080` (Apache-2.0 / MIT): `formal/Statement/Keccak.lean`, `crates/stable_prover/keccak_gkr/src/witness.rs:94-116`, `doc/leanvm/body/c-keccak-gkr.tex` (Annex C), and open issue `#721` |
 | Upstream library | `ethereum/EthLib` @ `212d502f4cdecf59985e427a7c31e5a623be5416` (CC0-1.0) |
