@@ -13,13 +13,17 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "A 1,601-AND lower bound for the full-state two-block keccak256 sponge",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-19-f80dc2b950c2-d6c4de0693d7",
+        "pr-31-cee380325adb-e2341f1cebae",
+        "pr-10-aa398be78c2d-f6c115ff234a"
+      ],
       "report": "reports/pr-117-f45570e715bd-5b08c7826b8a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47570418451",
-      "updatedAt": "2026-12-05T21:21:36.777Z",
+      "updatedAt": "2026-12-05T21:21:41.104Z",
       "commentId": 7445532030,
       "needsResume": true
     },
