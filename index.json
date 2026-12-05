@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Two full Keccak rounds need 3,200 ANDs at depth two with row-local first-stage products",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-26-3a2601ad982b-6d674a0b8939"
+      ],
       "report": "reports/pr-123-1a8e233d1951-834a17ed82d9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47581154494",
-      "updatedAt": "2026-12-05T23:28:00.156Z",
+      "updatedAt": "2026-12-05T23:28:05.482Z",
       "commentId": 7447392912,
       "needsResume": true
     },
