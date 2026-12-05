@@ -13,13 +13,17 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Independent audit of pr-69's 1,614-AND two-round bound: the 30x30 identity reproduces, the prefix argument checks, and the method does not lift to three rounds",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-69-e89cce226fc5-1eac7212c72d",
+        "pr-42-7b5cc7f5304b-40b3c340701e",
+        "pr-29-8debb74f3f6b-0e2857d5b090"
+      ],
       "report": "reports/pr-98-03164abcadd0-d8ca914cc046.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47543753593",
-      "updatedAt": "2026-12-05T16:46:45.749Z",
+      "updatedAt": "2026-12-05T16:46:50.809Z",
       "commentId": 7441554715,
       "needsResume": true
     },
