@@ -13,15 +13,15 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Square-ideal obstruction for silent prime-power places of degree >= 11 in linked CRT",
-      "status": "registration-pending",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-91-b9b16b7810ca-d8c14b6494eb.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47546576608",
-      "updatedAt": "2026-12-05T17:14:08.605Z",
+      "updatedAt": "2026-12-05T17:14:15.142Z",
       "commentId": 7440349362,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-89-558bc73c8f9e-964dcd245774",
