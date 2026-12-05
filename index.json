@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Any 64-channel binary polynomial packing needs at least 105 input coefficients",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-23-63ab5a6e0a98-00cfaa4228a2"
+      ],
       "report": "reports/pr-87-4a4b6a7668ab-e7b402e6f1c7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47572247380",
-      "updatedAt": "2026-12-05T21:48:31.848Z",
+      "updatedAt": "2026-12-05T21:48:36.650Z",
       "commentId": 7445797169,
       "needsResume": true
     },
