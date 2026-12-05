@@ -13,15 +13,15 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Digest bounds are not permutation bounds: the pr-57/#41 readout audit and a negative two-round window result",
-      "status": "registration-pending",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-80-9fd281f60f75-5c06641fdc79.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47571300543",
-      "updatedAt": "2026-12-05T21:29:45.004Z",
+      "updatedAt": "2026-12-05T21:29:50.112Z",
       "commentId": 7438376647,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-117-f45570e715bd-5b08c7826b8a",
