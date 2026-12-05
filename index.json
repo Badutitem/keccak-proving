@@ -20,13 +20,16 @@
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-101-1488671628e4-c7836b42fb39",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-101-1488671628e4-c7836b42fb39.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47547123131",
-      "updatedAt": "2026-12-05T17:30:09.326Z",
+      "updatedAt": "2026-12-05T17:30:16.218Z",
       "commentId": 7442043634,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-91-b9b16b7810ca-d8c14b6494eb",
