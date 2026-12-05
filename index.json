@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-123-1a8e233d1951-834a17ed82d9",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-26-3a2601ad982b-6d674a0b8939",
+            "points": "80",
+            "reason": "The downstream proof applies the earlier degree-refined counting result to the complement of its first-stage gate bank. Since every first-stage gate is a product of affine signals and therefore quadratic, this forces at least 1,600 additional gates, establishing m + 1600 ≤ k. Combined with the downstream's new row-local bound m ≥ 1600, it yields 3,200 gates. This is substantive reuse of a specialized mathematical result, not merely imported definitions or routine infrastructure. A generic total-gate lower bound would not replace the required count beyond the quadratic bank."
+          }
+        ],
+        "reason": "Award two bands, paying 80 points from the existing 120-point reserve. The earlier artifact supplies a distinct, essential counting component; the downstream separately develops the row-local first-stage argument, so the evidence does not indicate artificial splitting, circular attribution, or duplicate payment for the same component. Band3 is not warranted: the demonstrated impact is substantial but confined to one component of this extension. The remaining 40 points return to the downstream contributor, with the 480-point upfront payout unchanged and no recursive propagation."
+      },
       "dependencies": [
         "pr-26-3a2601ad982b-6d674a0b8939"
       ],
       "report": "reports/pr-123-1a8e233d1951-834a17ed82d9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47581154494",
-      "updatedAt": "2026-12-05T23:37:52.953Z",
+      "updatedAt": "2026-12-05T23:37:58.550Z",
       "commentId": 7447392912,
       "needsResume": true
     },
