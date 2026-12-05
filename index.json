@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-87-4a4b6a7668ab-e7b402e6f1c7",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-23-63ab5a6e0a98-00cfaa4228a2",
+            "points": "52",
+            "reason": "Substantive reuse is demonstrated in the proof body: the imported annihilator supplies the generator in the joint radical argument; restrict_rank bounds each quintic group's observation dimension by three; rank_cap and shrink provide the dimension-loss step in the shortening induction; and the imported 14-channel cubic cap supplies its rank-three endpoint. Replacing this packing-specific machinery would require substantial mathematical reconstruction, not merely substituting routine library facts. These interconnected uses justify one band2 award, not separate awards for each lemma. Classical Hankel background receives no discovery credit."
+          }
+        ],
+        "reason": "Award two bands for demonstrated reuse beyond routine infrastructure. The evidence establishes a forward dependency, with no demonstrated circular attribution or artificial splitting; overlapping uses are counted once. Band3 is not warranted because the downstream contribution is a modest formalization and integration of an established approach, not an unusually strong demonstrated advance. Allocate 52 points from the existing 80-point reserve and return the remaining 28 points to the downstream contributor. The 320-point upfront payout and fixed 400-point total budget remain unchanged; no recursive propagation occurs."
+      },
       "dependencies": [
         "pr-23-63ab5a6e0a98-00cfaa4228a2"
       ],
       "report": "reports/pr-87-4a4b6a7668ab-e7b402e6f1c7.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47572247380",
-      "updatedAt": "2026-12-05T22:00:09.713Z",
+      "updatedAt": "2026-12-05T22:00:15.299Z",
       "commentId": 7445797169,
       "needsResume": true
     },
