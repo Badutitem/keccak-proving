@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Cubic readers can support at most eleven independent binary products",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-132-da4777486d17-8115dc84a02e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47596586131",
-      "updatedAt": "2026-12-06T02:42:06.642Z",
+      "updatedAt": "2026-12-06T02:42:10.991Z",
       "commentId": 7449679340,
       "needsResume": true
     },
