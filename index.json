@@ -15,6 +15,23 @@
       "title": "pad10*1 keccak256 injectivity, generic multi-layer GKR composition, and KoalaBear^5 soundness",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "948",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "948",
+        "problem": "keccak-proving",
+        "returned_points": "88",
+        "total_award_budgets": "33400",
+        "total_awarded": "33280",
+        "total_impact_points": "1778",
+        "total_initial_points": "31502",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3282",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-172-fe07573f4f2c-838635427dd6.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47661104873",
-      "updatedAt": "2026-12-06T15:18:18.289Z",
+      "updatedAt": "2026-12-06T15:18:25.191Z",
       "commentId": 7459032016,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-179-ef9bae03ccd1-09c37bf06285",
