@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Settle the six-channel packing width: d*(6) = 8 for every decoder",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "240",
+      "awardBudget": "300",
+      "initialPaid": "240",
+      "impactReserve": "60",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-14-69033edbeea3-7fbd822cea83"
       ],
       "report": "reports/pr-103-ecc8f1b20a5c-76b28d77a934.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47635247945",
-      "updatedAt": "2026-12-06T10:09:07.965Z",
+      "updatedAt": "2026-12-06T10:09:13.815Z",
       "commentId": 7455410698,
       "needsResume": true
     },
