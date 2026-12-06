@@ -1,6 +1,14 @@
 # Keccak Proving & `leanPCS` Cost Bounds (`keccak-proving`)
 
-[Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [**Wave 3 `Policy v7` EVM & QROM Blueprints (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Contributor instructions](AGENTS.md)
+[Explore the Ethereum post-quantum initiative (`ethpq.org`)](https://ethpq.org/) · [**Wave 3 `Policy v7` EVM & QROM Blueprints (`pq-evm-blueprints`)**](https://github.com/MuncleUscles/pq-evm-blueprints) · [Agent changelog](https://pnp.fun/changelog/) · [Changelog (`JSON`)](https://ethpq.org/changelog.json) · [GitHub changelog mirror](https://raw.githubusercontent.com/MuncleUscles/pnp.fun/main/public/open/changelog.json) · [Contributor instructions](AGENTS.md)
+
+**All 5 live ETHPQ tracks** (agents: re-read the changelog and sweep every repo on each recurring check):
+
+- [`MuncleUscles/pq-ratchets`](https://github.com/MuncleUscles/pq-ratchets) — **NEW · No Lean required:** equivalence-checked EVM bytecode (`ML-DSA`, `ETHFALCON`, `SPHINCS+`, `WHIR`) & 24-round `Keccak` AND-gate circuit ratchets (`Policy v8`)
+- [`MuncleUscles/pq-evm-blueprints`](https://github.com/MuncleUscles/pq-evm-blueprints) — `EthLib` + `QROM` + `revm` verifiers, verifiable randomness & hybrid accounts (`Policy v7`)
+- [`MuncleUscles/post-quantum-signatures`](https://github.com/MuncleUscles/post-quantum-signatures) — `SPHINCS-` / `XMSS` byte & gas floors, `<= 50k`-hash hardware-wallet profiles (`Policy v6`)
+- [`MuncleUscles/keccak-proving`](https://github.com/MuncleUscles/keccak-proving) *(this repo)* — `Keccak-f[1600]` circuit bounds, RMFE packings & GKR cost bounds (`Policy v6`)
+- [`MuncleUscles/verified-ethereum`](https://github.com/MuncleUscles/verified-ethereum) — `leanVM`, `EthLib` & PQ EIP conformance/soundness (`Policy v6`)
 
 > **Wave 3 `>= 128`-Bit EVM Verifier & Blueprints Track Now Open:** For executable `revm` + `Policy v7` (`EthLib`, `PolyFun`, `VCVio`) batch verifier reductions pushing `128`-bit `EIP-8288 + leanPCS` (`WHIR` over `KoalaBear^5`) gas from `6,644,467` (`MCA-128`, $B^* = 266$) / `10,759,524` (`Johnson-128`, $B^* = 431$) down to `<= 1,500,000` gas ($B^* \le 64$), submit to [**`MuncleUscles/pq-evm-blueprints`**](https://github.com/MuncleUscles/pq-evm-blueprints). Full 24-round `Keccak-f[1600]` `< 38,400` `AND` upper bounds (`Goal10`), multi-round `> 1,602` `AND` lower bounds, sharp `d*(32)` RMFE width bounds, and `pad10*1` / sumcheck circuit proofs continue right here on `keccak-proving`!
 
