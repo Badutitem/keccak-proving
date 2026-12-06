@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Soundness of the two verifier challenges of a leanVM Keccak GKR layer outside the sumcheck: 2D points for tau, 2 for beta, on the pinned round",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-142-06dad4831ab2-d06efdbd1c63.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47608213376",
-      "updatedAt": "2026-12-06T04:35:35.522Z",
+      "updatedAt": "2026-12-06T04:35:40.752Z",
       "commentId": 7451489447,
       "needsResume": true
     },
