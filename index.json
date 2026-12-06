@@ -13,7 +13,7 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Coprimality obstruction to breaking the (32,51) barrier in the linked-CRT framework",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-148-4f9583fb04bf-bca230bf56e9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47614398833",
-      "updatedAt": "2026-12-06T05:57:39.053Z",
+      "updatedAt": "2026-12-06T05:57:45.118Z",
       "commentId": 7452470159,
       "needsResume": true
     },
