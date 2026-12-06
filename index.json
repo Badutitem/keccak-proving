@@ -20,13 +20,29 @@
       "impactReserve": "100",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-142-06dad4831ab2-d06efdbd1c63",
+        "status": "provisional",
+        "budget": 100,
+        "band_points": 33,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-138-d84b4a30ace4-15c9af301952",
+            "points": "33",
+            "reason": "Substantive proof-body reuse is demonstrated: clause 1 supplies the honest projection-check value used to prove the tau gap polynomial is nonzero, and clause 2 supplies the true folded claim against which incorrect openings are compared for beta soundness. These checked layer equations avoid re-deriving claim transport on the pinned round. They are useful but replaceable formal infrastructure for known annex mathematics, warranting modest impact rather than discovery credit."
+          }
+        ],
+        "reason": "Award one band for the two complementary uses of a single earlier artifact, not separate awards for its clauses or repeated applications. Completeness and the downstream cheating-prover bounds have distinct mathematical roles, so the evidence supports meaningful reuse rather than citation-only use or artificial splitting. The downstream completeness restatement earns no additional impact, and no circular attribution is demonstrated. The evidence does not justify a higher band. Pay 33 points from the existing 100-point reserve and return the remaining 67 to the downstream contributor; the 400-point upfront payout and fixed 500-point total remain unchanged. No recursive allocation is made."
+      },
       "dependencies": [
         "pr-138-d84b4a30ace4-15c9af301952"
       ],
       "report": "reports/pr-142-06dad4831ab2-d06efdbd1c63.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47608213376",
-      "updatedAt": "2026-12-06T04:43:18.016Z",
+      "updatedAt": "2026-12-06T04:43:23.853Z",
       "commentId": 7451489447,
       "needsResume": true
     },
