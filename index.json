@@ -15,6 +15,23 @@
       "title": "The 160-bit Ethereum address readout of the pinned Keccak chi costs exactly 160 AND gates",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "keccak-proving",
+        "returned_points": "60",
+        "total_award_budgets": "29700",
+        "total_awarded": "29580",
+        "total_impact_points": "1738",
+        "total_initial_points": "27842",
+        "total_note_points": "6900",
+        "total_reserved_points": "120",
+        "total_returned_points": "2702",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-156-46761d77580c-c568f14d6d6b.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47630623368",
-      "updatedAt": "2026-12-06T09:17:25.401Z",
+      "updatedAt": "2026-12-06T09:17:30.855Z",
       "commentId": 7454766841,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-81-e78f67531f2e-08e57c671dcd",
