@@ -15,21 +15,41 @@
       "title": "Coprimality obstruction to breaking the (32,51) barrier in the linked-CRT framework",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "26600",
+        "total_awarded": "26480",
+        "total_impact_points": "1578",
+        "total_initial_points": "24902",
+        "total_note_points": "6000",
+        "total_reserved_points": "120",
+        "total_returned_points": "2422",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-148-4f9583fb04bf-bca230bf56e9",
+        "status": "not-requested"
+      },
       "dependencies": [
         "pr-50-fc033de57c93-bc68972a519e",
         "pr-34-d5012d393e53-f3a8c1925953"
       ],
       "report": "reports/pr-148-4f9583fb04bf-bca230bf56e9.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47614398833",
-      "updatedAt": "2026-12-06T06:03:46.719Z",
+      "updatedAt": "2026-12-06T06:03:53.289Z",
       "commentId": 7452470159,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-141-5579af2b1fd0-01b67676317f",
