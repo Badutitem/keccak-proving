@@ -13,13 +13,20 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "Direct sums cannot reach (8,11): the (4,5) classification, the d-a=1 barrier, and the (5,6) squarefree impossibility",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-34-d5012d393e53-f3a8c1925953",
+        "pr-50-fc033de57c93-bc68972a519e",
+        "pr-35-19f77dc4bf9a-c34da629a514",
+        "pr-55-1631d054b7cb-e299335456f2",
+        "pr-58-39decb21195e-d7ba41c3501b",
+        "pr-65-2d26f14423c5-479e6d068ea1"
+      ],
       "report": "reports/pr-67-1d9bdea23507-5c3ca6160b42.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47587604261",
-      "updatedAt": "2026-12-06T00:27:08.421Z",
+      "updatedAt": "2026-12-06T00:27:12.542Z",
       "commentId": 7448340715,
       "needsResume": true
     },
