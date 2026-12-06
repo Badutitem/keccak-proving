@@ -13,15 +13,20 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "The full-state two-block sponge needs at least 1,612 AND gates",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "300",
+      "awardBudget": "300",
+      "initialPaid": "300",
+      "impactReserve": "0",
+      "reserveReturned": "0",
+      "reserveSettled": true,
       "impact": null,
       "dependencies": [
         "pr-44-f000c7401e14-26adf572ef74"
       ],
       "report": "reports/pr-153-33bdf9ec3673-f4b327d42a08.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47622004374",
-      "updatedAt": "2026-12-06T07:33:46.421Z",
+      "updatedAt": "2026-12-06T07:33:50.828Z",
       "commentId": 7453554313,
       "needsResume": true
     },
