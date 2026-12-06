@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR prover, opening: open.rs slices with transpose64 and BitFold evaluates every slot bit at a pack point",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1500",
+        "problem": "keccak-proving",
+        "returned_points": "300",
+        "total_award_budgets": "32500",
+        "total_awarded": "32380",
+        "total_impact_points": "1778",
+        "total_initial_points": "30602",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3102",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-174-a1149aa6fc90-37d0243a12d3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47654043714",
-      "updatedAt": "2026-12-06T13:42:17.518Z",
+      "updatedAt": "2026-12-06T13:42:23.714Z",
       "commentId": 7458032059,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-86-cbfdbf82e1c3-d2296d441e2d",
