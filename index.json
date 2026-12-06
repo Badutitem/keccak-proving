@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-134-38e890739441-f27d5a712484",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-34-d5012d393e53-f3a8c1925953",
+            "points": "40",
+            "reason": "The small-width proof substantively uses the earlier finite CRT encoder and localProduct reader identity, together with LinkedBits.correct, bounded and silentTop, to establish finite-coordinate recovery and the degree gap needed for the new construction. This is useful, replaceable infrastructure based on known CRT and local embedding methods, not discovery credit. The earlier linked large-channel construction is carried forward unchanged for channels 30–64; that duplicated branch does not independently justify a higher award. The new quotient-by-G² argument and small-width census remain downstream contributions."
+          }
+        ],
+        "reason": "Award one band, paying 40 points from the existing 120-point reserve. Actual proof-body reuse supports modest infrastructure impact, but the evidence does not establish unusually difficult-to-replace reuse or substantive transfer of the earlier novel linked construction into the new small-width argument. Treat the reused components as one coherent contribution rather than separate awards. No circular attribution is evidenced. Return the remaining 80 reserve points to the downstream contributor; the 480-point upfront payout and fixed 600-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-34-d5012d393e53-f3a8c1925953"
       ],
       "report": "reports/pr-134-38e890739441-f27d5a712484.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47602173415",
-      "updatedAt": "2026-12-06T03:33:40.300Z",
+      "updatedAt": "2026-12-06T03:33:45.355Z",
       "commentId": 7450525344,
       "needsResume": true
     },
