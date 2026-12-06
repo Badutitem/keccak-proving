@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM's Keccak GKR prover, a layer from the product polynomial through the skip: U(s) is the skip table's claim and all four skip rounds pass",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-170-7bd063d850ee-9033cd43d7b6",
+        "pr-168-89358d1242e6-ef12f872969e"
+      ],
       "report": "reports/pr-182-40ca0cfb5542-8c8f91985614.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47669995359",
-      "updatedAt": "2026-12-06T16:13:09.032Z",
+      "updatedAt": "2026-12-06T16:13:13.469Z",
       "commentId": 7460296106,
       "needsResume": true
     },
