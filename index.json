@@ -20,14 +20,36 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-126-c5d0dccdb214-efea5c71a242",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-10-aa398be78c2d-f6c115ff234a",
+            "points": "26",
+            "reason": "The downstream proof converts the verified round and full-permutation circuit bounds through bound_iff and lifts their actual circuit witnesses to obtain 1,600-product round and 38,400-product permutation bounds. Its general lift and conservativity theorem also use the existing gateSpan and MCAtMost model substantively. This avoids reconstructing the full pinned circuit, but the underlying circuit and counts are standard and replaceable infrastructure, warranting modest impact rather than discovery credit."
+          },
+          {
+            "band": 1,
+            "id": "pr-7-425532b3fd81-add4e98828bd",
+            "points": "26",
+            "reason": "The general lifting proof uses the packing's linear embedding, projection, degree bound and multiplication identity to implement each batch of AND gates with one bounded-width polynomial product. The selected packing theorem, converted through bundled_iff, supplies the concrete 32-instance, width-53 permutation bound. This is genuine algebraic reuse, not an import-only dependency, but the construction is known and alternative packings can instantiate the general theorem, limiting credit to useful, replaceable infrastructure."
+          }
+        ],
+        "reason": "The two artifacts provide distinct mathematical inputs: the verified Keccak circuit and the verified binary packing. Their downstream combination is meaningful reuse, with no demonstrated circular attribution, artificial splitting or duplicated award for the same input. Neither dependency establishes a new packing technique or an end-to-end proving improvement. Award two bands total, paying 52 points from the existing 80-point reserve; return the remaining 28 points to the downstream contributor. The 320-point upfront payout remains unchanged, with no additional issuance or recursive propagation. The evidence does not justify spending the third band."
+      },
       "dependencies": [
         "pr-10-aa398be78c2d-f6c115ff234a",
         "pr-7-425532b3fd81-add4e98828bd"
       ],
       "report": "reports/pr-126-c5d0dccdb214-efea5c71a242.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47591689663",
-      "updatedAt": "2026-12-06T01:38:26.672Z",
+      "updatedAt": "2026-12-06T01:38:32.088Z",
       "commentId": 7448961655,
       "needsResume": true
     },
