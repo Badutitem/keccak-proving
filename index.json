@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-138-d84b4a30ace4-15c9af301952",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-10-aa398be78c2d-f6c115ff234a",
+            "points": "40",
+            "reason": "Substantive infrastructure reuse is demonstrated: the downstream round map, linear map and row shifts are built from this artifact's wire transcription, and the projection and folded-claim proofs use those definitions. Its round-bound theorem also supplies the 1600-AND program through the downstream surjectivity argument. This ties the layer equations to the existing pinned round rather than an unrelated transcription. Band1 is appropriate because the equations and gate count are known, a replacement transcription is feasible, and the AND bound is confined to clause 0 rather than supporting the claim-transport algebra. Repeated private correspondence proofs receive no separate impact credit."
+          }
+        ],
+        "reason": "Award one band for useful, replaceable known infrastructure, not discovery. The evidence establishes actual mathematical integration, not merely citation or import. It does not demonstrate unusually strong impact or justify treating the separable program-bound clause as an additional contribution. No circular attribution or separately rewarded duplication is established. The allocation pays 40 points from the existing 120-point reserve; the remaining 80 points return to the downstream contributor. The 480-point upfront payout and fixed 600-point total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-10-aa398be78c2d-f6c115ff234a"
       ],
       "report": "reports/pr-138-d84b4a30ace4-15c9af301952.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47604131269",
-      "updatedAt": "2026-12-06T03:55:36.767Z",
+      "updatedAt": "2026-12-06T03:55:42.304Z",
       "commentId": 7450834971,
       "needsResume": true
     },
