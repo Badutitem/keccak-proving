@@ -15,6 +15,23 @@
       "title": "Attain the unrestricted binary packing width lower bound from eight through thirty channels",
       "status": "credited",
       "points": "560",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1554",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1554",
+        "problem": "keccak-proving",
+        "returned_points": "134",
+        "total_award_budgets": "23900",
+        "total_awarded": "23780",
+        "total_impact_points": "1453",
+        "total_initial_points": "22327",
+        "total_note_points": "4800",
+        "total_reserved_points": "120",
+        "total_returned_points": "2247",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-134-38e890739441-f27d5a712484.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47602173415",
-      "updatedAt": "2026-12-06T03:38:44.478Z",
+      "updatedAt": "2026-12-06T03:38:50.016Z",
       "commentId": 7450525344,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-133-8a101d74c5c8-af1c7d751490",
