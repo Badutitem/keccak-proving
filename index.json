@@ -20,13 +20,29 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-103-ecc8f1b20a5c-76b28d77a934",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-14-69033edbeea3-7fbd822cea83",
+            "points": "40",
+            "reason": "The downstream proof applies the earlier obstruction at six channels: recovery in degree below seven would force 6 <= 5. This supplies the complete lower-bound half, including arbitrary nonlinear decoders, and turns the new width-eight construction into an exact optimum. Reusing a uniform obstruction supported by explicit product-collision certificates is substantive mathematical reuse beyond routine infrastructure. An alternative existing width bound can supply the same conclusion, limiting replaceability-based impact and ruling out band3. Credit is for the obstruction actually used, not the unused five-channel witness or the downstream construction."
+          }
+        ],
+        "reason": "Award two bands, totaling 40 points from the existing 60-point reserve. The verified use establishes a meaningful part of the settled downstream theorem, rather than merely providing a citation or import. The evidence supports neither artificial splitting nor circular or duplicate attribution for this allocation. Return the remaining 20 reserve points to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-14-69033edbeea3-7fbd822cea83"
       ],
       "report": "reports/pr-103-ecc8f1b20a5c-76b28d77a934.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47635247945",
-      "updatedAt": "2026-12-06T10:11:12.271Z",
+      "updatedAt": "2026-12-06T10:11:18.735Z",
       "commentId": 7455410698,
       "needsResume": true
     },
