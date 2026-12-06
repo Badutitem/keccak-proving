@@ -15,13 +15,30 @@
       "title": "Structural audit of the 51-coefficient certificate: 208 dual vectors, 63 distinct, rank 14",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "0",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "0",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "30300",
+        "total_awarded": "30180",
+        "total_impact_points": "1778",
+        "total_initial_points": "28402",
+        "total_note_points": "7200",
+        "total_reserved_points": "120",
+        "total_returned_points": "2722",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-160-e0b42b0d2498-212c70ca63d0.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47640377546",
-      "updatedAt": "2026-12-06T11:09:09.394Z",
+      "updatedAt": "2026-12-06T11:09:14.942Z",
       "commentId": 7456123031,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-147-a272700faef2-7ace878fdbd3",
