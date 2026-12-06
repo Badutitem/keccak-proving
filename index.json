@@ -15,13 +15,30 @@
       "title": "The 256-bit digest readout of the pinned Keccak chi costs exactly 256 AND gates",
       "status": "rejected",
       "points": "0",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "600",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "600",
+        "problem": "keccak-proving",
+        "returned_points": "60",
+        "total_award_budgets": "30600",
+        "total_awarded": "30480",
+        "total_impact_points": "1778",
+        "total_initial_points": "28702",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "2722",
+        "transferable": false
+      },
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-162-6fd1a12e9539-e210e66a4f0a.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47646542332",
-      "updatedAt": "2026-12-06T12:11:54.415Z",
+      "updatedAt": "2026-12-06T12:12:01.102Z",
       "commentId": 7456987784,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-66-8917f8824cc0-0edae65aca15",
