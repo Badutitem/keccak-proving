@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Restore the truncated cubic moment bank and drop the certified cubic channel cap from fourteen to eleven on widths twenty to twenty-five",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-147-a272700faef2-7ace878fdbd3.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47638843554",
-      "updatedAt": "2026-12-06T10:53:31.890Z",
+      "updatedAt": "2026-12-06T10:53:37.364Z",
       "commentId": 7455912785,
       "needsResume": true
     },
