@@ -15,6 +15,23 @@
       "title": "Formally exclude 37 binary product channels at coefficient width 59",
       "status": "credited",
       "points": "348",
+      "walletTotalPoints": {
+        "impact_points": "52",
+        "initial_points": "1902",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1954",
+        "problem": "keccak-proving",
+        "returned_points": "162",
+        "total_award_budgets": "26000",
+        "total_awarded": "25880",
+        "total_impact_points": "1578",
+        "total_initial_points": "24302",
+        "total_note_points": "5400",
+        "total_reserved_points": "120",
+        "total_returned_points": "2422",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-129-56371adc8fd2-6d695864dc4c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47610904183",
-      "updatedAt": "2026-12-06T05:27:25.404Z",
+      "updatedAt": "2026-12-06T05:27:31.448Z",
       "commentId": 7451924627,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-144-84f141076957-ccba08660d7a",
