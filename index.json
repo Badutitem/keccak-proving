@@ -20,13 +20,29 @@
       "impactReserve": "80",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-129-56371adc8fd2-6d695864dc4c",
+        "status": "provisional",
+        "budget": 80,
+        "band_points": 26,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-132-da4777486d17-8115dc84a02e",
+            "points": "52",
+            "reason": "Substantive reuse beyond routine infrastructure is demonstrated in the verified downstream proof. The eleven-channel cubic capacity bounds the all-cubic branch of the width induction, reducing the remaining obstruction to the separately excluded nine-channel endpoint. The downstream codimension argument also reuses the artifact's support-price bounds, divisor-space machinery and reader-square vanishing lemmas. Its certified rank-four shortening supplies the child packing and quantitative guarantees to which the sharpened width law is applied. These are concrete mathematical inputs, not citation-only use. The earlier fourteen-channel capacity does not directly replace the eleven-channel threshold. Count these related uses as one award, not separate allocations."
+          }
+        ],
+        "reason": "Award two bands, totaling 52 points from the existing 80-point reserve; return the remaining 28 points to the downstream contributor, leaving the 320-point upfront payout unchanged. The evidence supports a substantive reusable cubic-capacity and support-analysis component, with no demonstrated circular dependency or artificial splitting warranting rejection. However, the general width inequality and numerical exclusion were already known, and the final child clause combines existing results rather than establishing a separate discovery. This limits demonstrated impact and does not justify band3. No recursive propagation or additional points are awarded."
+      },
       "dependencies": [
         "pr-132-da4777486d17-8115dc84a02e"
       ],
       "report": "reports/pr-129-56371adc8fd2-6d695864dc4c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47610904183",
-      "updatedAt": "2026-12-06T05:23:20.329Z",
+      "updatedAt": "2026-12-06T05:23:25.317Z",
       "commentId": 7451924627,
       "needsResume": true
     },
