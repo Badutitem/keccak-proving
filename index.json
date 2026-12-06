@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Formally exclude 37 binary product channels at coefficient width 59",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-132-da4777486d17-8115dc84a02e"
+      ],
       "report": "reports/pr-129-56371adc8fd2-6d695864dc4c.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47610904183",
-      "updatedAt": "2026-12-06T05:12:07.455Z",
+      "updatedAt": "2026-12-06T05:12:12.446Z",
       "commentId": 7451924627,
       "needsResume": true
     },
