@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR prover, the eq tables: eq_table_serial, eq_table's tensor split and shrink_eq_high build and marginalize eq(r, .)",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2100",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2100",
+        "problem": "keccak-proving",
+        "returned_points": "420",
+        "total_award_budgets": "33100",
+        "total_awarded": "32980",
+        "total_impact_points": "1778",
+        "total_initial_points": "31202",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3222",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-176-7098d9fc14a9-fecb7499cdf2.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47658028217",
-      "updatedAt": "2026-12-06T14:17:45.961Z",
+      "updatedAt": "2026-12-06T14:17:51.889Z",
       "commentId": 7458593452,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-175-c3d92bc5e6b8-4fd793be23f1",
