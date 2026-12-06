@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-125-631be41f3629-00d28c6ce451",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-26-3a2601ad982b-6d674a0b8939",
+            "points": "80",
+            "reason": "The downstream proof uses PR 26's QuadraticBoundary.result (component .2.2.2, the quadratic-bank counting theorem) directly in KeccakEssential.result. It supplies the 1,600 high-degree gates outside the first-stage bank, and the argument needs the unrestricted-readout form with an arbitrary complement-of-bank quadratic hypothesis. This is the second half of the 2,400 total (m+1600<=k). It is not a citation-only import: the downstream proof instantiates it with a specific bank built from the first-stage products and uses it to charge the second stage. Its chi-transfer and quadratic-classification machinery is also mathematically load-bearing for the 1,600 count rather than routine known infrastructure. The downstream also reproves a separate essentiality lemma for the 800 bound, so PR 26 is substantive but covers only one of the two components, which is why this is not band 3."
+          }
+        ],
+        "reason": "Only one eligible earlier artifact exists (PR 26), and its use in the downstream proof body is substantive and verified: it supplies the 1,600 above-quadratic gate charge via the quadratic-boundary counting theorem, needed for the 2,400 total. It is not replaceable by routine infrastructure, but the downstream's new 800 first-stage bound is independent work, so band 2 is appropriate rather than band 3. One band is allocated and the remaining reserve returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-26-3a2601ad982b-6d674a0b8939"
       ],
       "report": "reports/pr-125-631be41f3629-00d28c6ce451.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47589024582",
-      "updatedAt": "2026-12-06T01:04:10.094Z",
+      "updatedAt": "2026-12-06T01:04:15.770Z",
       "commentId": 7448555873,
       "needsResume": true
     },
