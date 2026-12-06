@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-140-2267d7a17d5c-dc4ace121080",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-134-38e890739441-f27d5a712484",
+            "points": "80",
+            "reason": "Substantive reuse beyond routine infrastructure: the downstream proof applies CombinedUpper.family to retain the packing widths for channels 8–33 and uses ProjectiveAssembly.encodeWithTop for its new 34–64 construction. Its three-channel infinity argument also concretely extends the earlier two-channel construction's degree-clearance and quotient-by-squared-modulus method. This is more than a citation or imported definition. However, the downstream contribution supplies its own stronger clearance proof, three-channel block and checked place census, so unusually strong impact warranting band3 is not demonstrated."
+          }
+        ],
+        "reason": "Award two bands, totaling 80 points from the existing 120-point reserve; return the remaining 40 points to the downstream contributor, leaving the 480-point upfront payout unchanged. The retained family and extended construction are assessed together, not as separate awards. Routine CRT machinery inherited transitively is not independently rewarded or treated as a new discovery. The evidence supports meaningful mathematical reuse without demonstrated artificial splitting, circular attribution or duplicate allocation. No recursive propagation or additional budget is authorized."
+      },
       "dependencies": [
         "pr-134-38e890739441-f27d5a712484"
       ],
       "report": "reports/pr-140-2267d7a17d5c-dc4ace121080.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47617861201",
-      "updatedAt": "2026-12-06T06:51:48.007Z",
+      "updatedAt": "2026-12-06T06:51:52.731Z",
       "commentId": 7452970369,
       "needsResume": true
     },
