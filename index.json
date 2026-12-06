@@ -15,6 +15,23 @@
       "title": "Join Cost Models A and B: a binary packing lifts every AND circuit gate for gate, so 32 Keccak-f[1600] permutations cost 38,400 products of width 53",
       "status": "credited",
       "points": "348",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "948",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "948",
+        "problem": "keccak-proving",
+        "returned_points": "148",
+        "total_award_budgets": "22200",
+        "total_awarded": "22080",
+        "total_impact_points": "1307",
+        "total_initial_points": "20773",
+        "total_note_points": "4500",
+        "total_reserved_points": "120",
+        "total_returned_points": "2113",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -49,9 +66,9 @@
       ],
       "report": "reports/pr-126-c5d0dccdb214-efea5c71a242.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47591689663",
-      "updatedAt": "2026-12-06T01:42:30.030Z",
+      "updatedAt": "2026-12-06T01:42:36.784Z",
       "commentId": 7448961655,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-125-631be41f3629-00d28c6ce451",
