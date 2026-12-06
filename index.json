@@ -20,14 +20,36 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-155-dcb744bb08fe-012dd94be9a8",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-146-b97df8b7ef9c-385e5250fb46",
+            "points": "20",
+            "reason": "The downstream proof uses all three clauses: identifying the initial cube sum, supplying the degree-3 bad-challenge bound at transcript-dependent folded tables throughout the induction, and converting a false terminal claim with passing openings into the beta bound. This is meaningful reuse of checked layer infrastructure, not merely an import. The underlying sumcheck argument and table identities are known and replaceable by re-proving them, warranting modest infrastructure credit only."
+          },
+          {
+            "band": 1,
+            "id": "pr-142-06dad4831ab2-d06efdbd1c63",
+            "points": "20",
+            "reason": "The downstream proof directly applies the tau soundness clause to construct the exceptional set of at most 2D points for a false incoming claim and a polynomial passing the projection check. This supplies a distinct protocol-specific premise needed before the adaptive sumcheck induction. The root-count argument is known and replaceable, so the award is limited to infrastructure impact; its beta clause, already used through the other dependency, receives no additional allocation."
+          }
+        ],
+        "reason": "Award two bands totaling 40 points from the existing 60-point reserve; return the remaining 20 points to the downstream contributor, leaving the 240-point upfront payout and 300-point total budget unchanged. The earlier artifacts provide distinct mathematical interfaces that the downstream transcript-counting proof substantively composes. Their separation does not by itself establish artificial splitting, and the supplied proof evidence shows an acyclic dependency chain rather than circular attribution. Shared definitions and the indirectly reused beta argument are not counted as separate impacts. Known mathematics and replaceability preclude stronger awards here. No recursive propagation occurs."
+      },
       "dependencies": [
         "pr-146-b97df8b7ef9c-385e5250fb46",
         "pr-142-06dad4831ab2-d06efdbd1c63"
       ],
       "report": "reports/pr-155-dcb744bb08fe-012dd94be9a8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47625059472",
-      "updatedAt": "2026-12-06T08:14:29.474Z",
+      "updatedAt": "2026-12-06T08:14:34.589Z",
       "commentId": 7453984243,
       "needsResume": true
     },
