@@ -15,18 +15,38 @@
       "title": "Five of the six k=32 descent endpoints are Cubic-satisfiable; the credited projective witness fails at (14,21)",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "24800",
+        "total_awarded": "24680",
+        "total_impact_points": "1493",
+        "total_initial_points": "23187",
+        "total_note_points": "5100",
+        "total_reserved_points": "120",
+        "total_returned_points": "2327",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-139-d707c7808f50-822198e56c19",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-139-d707c7808f50-822198e56c19.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47606594072",
-      "updatedAt": "2026-12-06T04:18:22.749Z",
+      "updatedAt": "2026-12-06T04:18:30.297Z",
       "commentId": 7451230715,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-138-d84b4a30ace4-15c9af301952",
