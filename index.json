@@ -15,18 +15,38 @@
       "title": "First exact (7,12) silent place and exact (8,12) exclusions: 2k-12 stands",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "30000",
+        "total_awarded": "29880",
+        "total_impact_points": "1738",
+        "total_initial_points": "28142",
+        "total_note_points": "7200",
+        "total_reserved_points": "120",
+        "total_returned_points": "2702",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-157-3172810bfbb0-4567e9b229ac",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-157-3172810bfbb0-4567e9b229ac.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47633592404",
-      "updatedAt": "2026-12-06T09:42:53.061Z",
+      "updatedAt": "2026-12-06T09:42:58.715Z",
       "commentId": 7455179736,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-156-46761d77580c-c568f14d6d6b",
