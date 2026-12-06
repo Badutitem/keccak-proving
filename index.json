@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Two-round Keccak needs 2,400 ANDs at multiplicative depth two with arbitrary cross-row mixing",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-125-631be41f3629-00d28c6ce451.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47589024582",
-      "updatedAt": "2026-12-06T00:57:10.770Z",
+      "updatedAt": "2026-12-06T00:57:16.014Z",
       "commentId": 7448555873,
       "needsResume": true
     },
