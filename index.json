@@ -20,13 +20,29 @@
       "impactReserve": "160",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-132-da4777486d17-8115dc84a02e",
+        "status": "provisional",
+        "budget": 160,
+        "band_points": 53,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-23-63ab5a6e0a98-00cfaa4228a2",
+            "points": "106",
+            "reason": "Substantive mathematical reuse is demonstrated in two connected parts of the downstream proof. The reader-compression inequality bounds the codimension of each annihilator cut, supporting the new eleven-channel capacity argument. The earlier unrestricted descent law is then applied directly, with its cubic alternative eliminated by the new bound, to obtain rank-four shortening with the original channel, width and rank guarantees. Replacing these specialized results would require substantial mathematical reconstruction, not merely changing definitions or imports. Classical annihilator theory receives no discovery credit, and the superseded fourteen-channel bound receives no separate award."
+          }
+        ],
+        "reason": "Award two bands for the earlier artifact's demonstrated, nonroutine contribution. Its compression and descent results are counted together rather than split into duplicate awards. The evidence shows a genuine extension, with no demonstrated artificial splitting or circular attribution, but does not establish unusually strong impact warranting band3. The allocation pays 106 points from the existing 160-point reserve; the remaining 54 points return to the downstream contributor. The 640-point upfront payout and fixed 800-point total remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-23-63ab5a6e0a98-00cfaa4228a2"
       ],
       "report": "reports/pr-132-da4777486d17-8115dc84a02e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47596586131",
-      "updatedAt": "2026-12-06T02:45:52.545Z",
+      "updatedAt": "2026-12-06T02:45:57.793Z",
       "commentId": 7449679340,
       "needsResume": true
     },
