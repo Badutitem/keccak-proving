@@ -15,6 +15,23 @@
       "title": "Exact field multiplication counts for a packed Keccak layer prover and two algebraic verifier checks per layer",
       "status": "credited",
       "points": "500",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "500",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "500",
+        "problem": "keccak-proving",
+        "returned_points": "100",
+        "total_award_budgets": "33900",
+        "total_awarded": "33780",
+        "total_impact_points": "1778",
+        "total_initial_points": "32002",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "3382",
+        "transferable": false
+      },
       "awardBudget": "500",
       "initialPaid": "400",
       "impactReserve": "100",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-169-620e49a0d5f9-a88e55e1e466.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47665870222",
-      "updatedAt": "2026-12-06T15:58:49.413Z",
+      "updatedAt": "2026-12-06T15:58:54.873Z",
       "commentId": 7459704543,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-181-5e683aef43b6-f86c78069878",
