@@ -15,6 +15,23 @@
       "title": "Settle the six-channel packing width: d*(6) = 8 for every decoder",
       "status": "credited",
       "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "260",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "260",
+        "problem": "keccak-proving",
+        "returned_points": "20",
+        "total_award_budgets": "30300",
+        "total_awarded": "30180",
+        "total_impact_points": "1778",
+        "total_initial_points": "28402",
+        "total_note_points": "7200",
+        "total_reserved_points": "120",
+        "total_returned_points": "2722",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "240",
       "impactReserve": "60",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-103-ecc8f1b20a5c-76b28d77a934.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47635247945",
-      "updatedAt": "2026-12-06T10:16:12.271Z",
+      "updatedAt": "2026-12-06T10:16:19.382Z",
       "commentId": 7455410698,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-157-3172810bfbb0-4567e9b229ac",
