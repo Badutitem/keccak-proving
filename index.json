@@ -15,6 +15,23 @@
       "title": "Correct and exact prefix-cache scheduling for variable-length Keccak-256 batches",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "700",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "700",
+        "problem": "keccak-proving",
+        "returned_points": "80",
+        "total_award_budgets": "31000",
+        "total_awarded": "30880",
+        "total_impact_points": "1778",
+        "total_initial_points": "29102",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "2802",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-163-2bbacbcf4d01-0b0ed6b47eb8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47646649289",
-      "updatedAt": "2026-12-06T12:27:38.383Z",
+      "updatedAt": "2026-12-06T12:27:43.710Z",
       "commentId": 7457004608,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-162-6fd1a12e9539-e210e66a4f0a",
