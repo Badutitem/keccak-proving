@@ -15,6 +15,23 @@
       "title": "Cubic readers can support at most eleven independent binary products",
       "status": "credited",
       "points": "694",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "994",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "994",
+        "problem": "keccak-proving",
+        "returned_points": "54",
+        "total_award_budgets": "23000",
+        "total_awarded": "22880",
+        "total_impact_points": "1413",
+        "total_initial_points": "21467",
+        "total_note_points": "4500",
+        "total_reserved_points": "120",
+        "total_returned_points": "2167",
+        "transferable": false
+      },
       "awardBudget": "800",
       "initialPaid": "640",
       "impactReserve": "160",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-132-da4777486d17-8115dc84a02e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47596586131",
-      "updatedAt": "2026-12-06T02:50:00.123Z",
+      "updatedAt": "2026-12-06T02:50:06.812Z",
       "commentId": 7449679340,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-112-0b96885abe8f-5c3050d7427e",
