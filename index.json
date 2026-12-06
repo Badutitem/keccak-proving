@@ -13,15 +13,15 @@
       "evidenceKind": "research-note",
       "verification": "not-formal",
       "title": "A 258-AND lower bound for the two-block keccak256 digest",
-      "status": "registration-pending",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-81-48af8cb5ed17-7a94a3067d04.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47586177396",
-      "updatedAt": "2026-12-06T00:22:00.163Z",
+      "updatedAt": "2026-12-06T00:22:04.727Z",
       "commentId": 7438029110,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-109-3c738e940950-2fbe934cbd5d",
