@@ -15,6 +15,23 @@
       "title": "Two-round Keccak needs 2,400 ANDs at multiplicative depth two with arbitrary cross-row mixing",
       "status": "credited",
       "points": "520",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1340",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "1340",
+        "problem": "keccak-proving",
+        "returned_points": "80",
+        "total_award_budgets": "21800",
+        "total_awarded": "21680",
+        "total_impact_points": "1255",
+        "total_initial_points": "20425",
+        "total_note_points": "4500",
+        "total_reserved_points": "120",
+        "total_returned_points": "2085",
+        "transferable": false
+      },
       "awardBudget": "600",
       "initialPaid": "480",
       "impactReserve": "120",
@@ -42,9 +59,9 @@
       ],
       "report": "reports/pr-125-631be41f3629-00d28c6ce451.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47589024582",
-      "updatedAt": "2026-12-06T01:09:15.933Z",
+      "updatedAt": "2026-12-06T01:09:22.085Z",
       "commentId": 7448555873,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-67-1d9bdea23507-5c3ca6160b42",
