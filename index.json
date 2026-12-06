@@ -15,6 +15,23 @@
       "title": "leanVM's Keccak GKR prover, step 3 after the skip: table.rs pair and fold_rows with Sumcheck::round send the honest normalized round polynomials",
       "status": "credited",
       "points": "400",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "400",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "400",
+        "problem": "keccak-proving",
+        "returned_points": "80",
+        "total_award_budgets": "31400",
+        "total_awarded": "31280",
+        "total_impact_points": "1778",
+        "total_initial_points": "29502",
+        "total_note_points": "7500",
+        "total_reserved_points": "120",
+        "total_returned_points": "2882",
+        "transferable": false
+      },
       "awardBudget": "400",
       "initialPaid": "320",
       "impactReserve": "80",
@@ -33,9 +50,9 @@
       "dependencies": [],
       "report": "reports/pr-166-6d46411fcb61-b88c467a78ba.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47649181873",
-      "updatedAt": "2026-12-06T12:45:32.281Z",
+      "updatedAt": "2026-12-06T12:45:39.527Z",
       "commentId": 7457356834,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-163-2bbacbcf4d01-0b0ed6b47eb8",
