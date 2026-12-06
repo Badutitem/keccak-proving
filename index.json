@@ -15,20 +15,40 @@
       "title": "The full-state two-block sponge needs at least 1,612 AND gates",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "28400",
+        "total_awarded": "28280",
+        "total_impact_points": "1698",
+        "total_initial_points": "26582",
+        "total_note_points": "6600",
+        "total_reserved_points": "120",
+        "total_returned_points": "2542",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-153-33bdf9ec3673-f4b327d42a08",
+        "status": "not-requested"
+      },
       "dependencies": [
         "pr-44-f000c7401e14-26adf572ef74"
       ],
       "report": "reports/pr-153-33bdf9ec3673-f4b327d42a08.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47622004374",
-      "updatedAt": "2026-12-06T07:33:50.828Z",
+      "updatedAt": "2026-12-06T07:33:56.476Z",
       "commentId": 7453554313,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-136-a66fa91506b1-5444bc61f496",
