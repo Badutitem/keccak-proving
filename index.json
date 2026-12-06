@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "First-round AND lower bound for Solidity address mappings",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-112-0b96885abe8f-5c3050d7427e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47595655259",
-      "updatedAt": "2026-12-06T02:20:58.481Z",
+      "updatedAt": "2026-12-06T02:21:04.051Z",
       "commentId": 7449568389,
       "needsResume": true
     },
