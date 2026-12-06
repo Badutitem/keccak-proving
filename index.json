@@ -13,15 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Completeness of one layer of leanVM's packed Keccak GKR on the pinned round: the projection check and the folded claim with transposed weights",
-      "status": "approved",
-      "points": "0",
+      "status": "credited",
+      "points": "480",
+      "awardBudget": "600",
+      "initialPaid": "480",
+      "impactReserve": "120",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-10-aa398be78c2d-f6c115ff234a"
       ],
       "report": "reports/pr-138-d84b4a30ace4-15c9af301952.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47604131269",
-      "updatedAt": "2026-12-06T03:53:25.143Z",
+      "updatedAt": "2026-12-06T03:53:30.697Z",
       "commentId": 7450834971,
       "needsResume": true
     },
