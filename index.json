@@ -20,14 +20,36 @@
       "impactReserve": "60",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-182-40ca0cfb5542-8c8f91985614",
+        "status": "provisional",
+        "budget": 60,
+        "band_points": 20,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-170-7bd063d850ee-9033cd43d7b6",
+            "points": "20",
+            "reason": "The downstream proof substantively uses Kb.polynomial to establish the product polynomial's coefficient meaning and derive the honest starting claim. This is useful verified infrastructure, but the coefficient identity is known implementation-level mathematics and is replaceable by re-deriving the bit-sliced computation."
+          },
+          {
+            "band": 1,
+            "id": "pr-168-89358d1242e6-ef12f872969e",
+            "points": "20",
+            "reason": "The downstream proof uses Ks.skip_rounds for the skip table's binary-point interpretation and the induction establishing all four rounds from the starting claim. This is useful, substantive infrastructure, but the round and table identities are replaceable by restating or reproving the underlying sumcheck facts."
+          }
+        ],
+        "reason": "Both earlier artifacts are independently verified as proof-body dependencies in a formal composition that bridges the product polynomial to the skip table and its four rounds. Their uses are meaningful, not citation-only, but chiefly formalize known prover behavior; the downstream work is bounded composition rather than a new mathematical discovery. Band 1 is appropriate for each. No band is allocated to the downstream result itself, and the remaining reserve is not spent."
+      },
       "dependencies": [
         "pr-170-7bd063d850ee-9033cd43d7b6",
         "pr-168-89358d1242e6-ef12f872969e"
       ],
       "report": "reports/pr-182-40ca0cfb5542-8c8f91985614.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47669995359",
-      "updatedAt": "2026-12-06T16:23:52.885Z",
+      "updatedAt": "2026-12-06T16:23:58.130Z",
       "commentId": 7460296106,
       "needsResume": true
     },
