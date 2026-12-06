@@ -13,15 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "The anchor's Keccak-f[1600] round constants, rho offsets and pi indices are exactly FIPS 202 Algorithms 2, 3, 5 and 6",
-      "status": "approved",
+      "status": "expired",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-141-5579af2b1fd0-01b67676317f.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47623346763",
-      "updatedAt": "2026-12-06T07:37:57.013Z",
+      "updatedAt": "2026-12-06T07:38:02.501Z",
       "commentId": 7452439189,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-153-33bdf9ec3673-f4b327d42a08",
