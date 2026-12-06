@@ -15,18 +15,38 @@
       "title": "Shared-prefix two-block Keccak-256 digests save an extra 1,600 ANDs at the split",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "23300",
+        "total_awarded": "23180",
+        "total_impact_points": "1413",
+        "total_initial_points": "21767",
+        "total_note_points": "4800",
+        "total_reserved_points": "120",
+        "total_returned_points": "2167",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-133-8a101d74c5c8-af1c7d751490",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-133-8a101d74c5c8-af1c7d751490.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47600022025",
-      "updatedAt": "2026-12-06T03:01:16.920Z",
+      "updatedAt": "2026-12-06T03:01:23.815Z",
       "commentId": 7450199882,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-132-da4777486d17-8115dc84a02e",
