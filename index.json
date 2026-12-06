@@ -15,18 +15,38 @@
       "title": "Ethereum address derivation: a 160-AND readout, exact first rounds for EOA/CREATE/CREATE2, and a 32-byte CREATE2 salt costing 1,536",
       "status": "credited",
       "points": "300",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "300",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "300",
+        "problem": "keccak-proving",
+        "returned_points": "0",
+        "total_award_budgets": "28100",
+        "total_awarded": "27980",
+        "total_impact_points": "1698",
+        "total_initial_points": "26282",
+        "total_note_points": "6300",
+        "total_reserved_points": "120",
+        "total_returned_points": "2542",
+        "transferable": false
+      },
       "awardBudget": "300",
       "initialPaid": "300",
       "impactReserve": "0",
       "reserveReturned": "0",
       "reserveSettled": true,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-152-8d6f9108b7f4-95aa259c152e",
+        "status": "not-requested"
+      },
       "dependencies": [],
       "report": "reports/pr-152-8d6f9108b7f4-95aa259c152e.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47619848079",
-      "updatedAt": "2026-12-06T07:08:20.090Z",
+      "updatedAt": "2026-12-06T07:08:25.422Z",
       "commentId": 7453244561,
-      "needsResume": true
+      "needsResume": false
     },
     {
       "id": "pr-140-2267d7a17d5c-dc4ace121080",
