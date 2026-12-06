@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Attain the unrestricted binary packing width lower bound from eight through thirty channels",
-      "status": "provisional",
+      "status": "approved",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-134-38e890739441-f27d5a712484.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47602173415",
-      "updatedAt": "2026-12-06T03:30:43.210Z",
+      "updatedAt": "2026-12-06T03:30:48.348Z",
       "commentId": 7450525344,
       "needsResume": true
     },
