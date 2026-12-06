@@ -13,13 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Soundness of one whole layer of leanVM's Keccak GKR against an adaptive prover: at most (2D + 3(m+n) + 2) |E|^(m+n+1) accepting challenge tuples",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-146-b97df8b7ef9c-385e5250fb46",
+        "pr-142-06dad4831ab2-d06efdbd1c63"
+      ],
       "report": "reports/pr-155-dcb744bb08fe-012dd94be9a8.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47625059472",
-      "updatedAt": "2026-12-06T08:04:16.071Z",
+      "updatedAt": "2026-12-06T08:04:21.300Z",
       "commentId": 7453984243,
       "needsResume": true
     },
