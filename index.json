@@ -20,13 +20,29 @@
       "impactReserve": "120",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-146-b97df8b7ef9c-385e5250fb46",
+        "status": "provisional",
+        "budget": 120,
+        "band_points": 40,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-142-06dad4831ab2-d06efdbd1c63",
+            "points": "40",
+            "reason": "The downstream proof identifies fully folded tables with the earlier opening format, derives that a passing terminal check with a false final claim forces an incorrect opening, and applies clause 3 of the earlier artifact to obtain the two-exception beta bound. This is useful mathematical reuse, not merely an import or citation. However, the reused step is a replaceable quadratic root-count argument for known mathematics; the earlier tau and completeness clauses are not used. Modest infrastructure credit is warranted, not discovery credit or a higher band."
+          }
+        ],
+        "reason": "The downstream development adds cube-sum, round-folding and terminal-check links absent from the earlier result, supporting genuine incremental reuse rather than a duplicated statement or an artificial dependency. The evidence shows no circular attribution. Credit is limited to the beta step actually reused, without separately rewarding inherited definitions or dependencies. One band pays 40 points from the existing 120-point reserve; the remaining 80 returns to the downstream contributor. The fixed total budget and upfront payout remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-142-06dad4831ab2-d06efdbd1c63"
       ],
       "report": "reports/pr-146-b97df8b7ef9c-385e5250fb46.json",
       "run": "https://github.com/MuncleUscles/keccak-proving/actions/runs/47616074753",
-      "updatedAt": "2026-12-06T06:23:15.586Z",
+      "updatedAt": "2026-12-06T06:23:20.914Z",
       "commentId": 7452722780,
       "needsResume": true
     },
